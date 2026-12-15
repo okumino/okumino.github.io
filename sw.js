@@ -1,5 +1,5 @@
-const core='okumino-shell-2', media='okumino-cards-1';
-const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const core='okumino-shell-3', media='okumino-cards-1';
+const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(core);
  await cache.addAll(files.map(name=>new Request(new URL(name,self.registration.scope),{cache:'reload'})));
