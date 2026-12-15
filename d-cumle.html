@@ -264,7 +264,17 @@ opacity:.95}
  .btn{padding:0 4px;}
 }
 </style>
-<style>.hint .okumino-back{color:#30256b;font-weight:700;text-decoration:underline;white-space:nowrap}.hint .okumino-back:focus-visible{outline:2px solid #30256b}.hint{position:relative;z-index:3}html,body{height:100%;height:100dvh}body{height:100dvh}.app{height:100dvh}@media(max-width:820px) and (orientation:landscape){.app{height:98dvh;margin:1dvh auto}}@media(max-height:600px){.hint{font-size:10px!important}}</style><style>.mediaZone{position:relative}.is-hidden #loadStatus{display:none}.app{height:100dvh}.header a.badge{text-decoration:none;pointer-events:auto;z-index:5}.header a.badge .small{font:700 clamp(9px,1.3vw,15px) system-ui;white-space:nowrap}</style><style>.header a.badge{display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:0!important;gap:0!important}.header a.badge .small{display:block!important;font:700 10px/1.1 system-ui!important;color:#532812!important;margin:0!important}.header a.badge .big{font-size:clamp(19px,min(6vw,5vh),50px)!important;line-height:1!important}@media(max-height:500px){.header a.badge .big{font-size:16px!important}}@media(min-width:900px){.header a.badge .small{font-size:13px!important}}</style></head>
+<style>.hint .okumino-back{color:#30256b;font-weight:700;text-decoration:underline;white-space:nowrap}.hint .okumino-back:focus-visible{outline:2px solid #30256b}.hint{position:relative;z-index:3}html,body{height:100%;height:100dvh}body{height:100dvh}.app{height:100dvh}@media(max-width:820px) and (orientation:landscape){.app{height:98dvh;margin:1dvh auto}}@media(max-height:600px){.hint{font-size:10px!important}}</style><style>.mediaZone{position:relative}.is-hidden #loadStatus{display:none}.app{height:100dvh}.header a.badge{text-decoration:none;pointer-events:auto;z-index:5}.header a.badge .small{font:700 clamp(9px,1.3vw,15px) system-ui;white-space:nowrap}</style><style>.header a.badge{display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:0!important;gap:0!important}.header a.badge .small{display:block!important;font:700 10px/1.1 system-ui!important;color:#532812!important;margin:0!important}.header a.badge .big{font-size:clamp(19px,min(6vw,5vh),50px)!important;line-height:1!important}@media(max-height:500px){.header a.badge .big{font-size:16px!important}}@media(min-width:900px){.header a.badge .small{font-size:13px!important}}</style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OKUMİNO"><meta name="mobile-web-app-capable" content="yes">
+<script>
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+</script><script>
+  const okuPage='d-cumle.html';
+  let okuSaved=null;
+  try{okuSaved=JSON.parse(localStorage.getItem('oku.'+okuPage))}catch{}
+  function okuSave(at,total,extra={}){
+   try{localStorage.setItem('oku.'+okuPage,JSON.stringify({at,total,...extra}));localStorage.setItem('oku.last',okuPage)}catch{}
+  }
+  </script></head>
 <body>
 <div class="app">
   <div class="header">
@@ -295,7 +305,7 @@ opacity:.95}
 </div>
 <script>
 const entries=[{"sentence": "Dede dut yer.", "img": "d-cumle-1/001.jpg", "originalNumber": 1}, {"sentence": "Dilan dans eder.", "img": "d-cumle-1/002.jpg", "originalNumber": 2}, {"sentence": "Dana ot yedi.", "img": "d-cumle-1/003.jpg", "originalNumber": 3}, {"sentence": "Damdan su damlar.", "img": "d-cumle-1/004.jpg", "originalNumber": 4}, {"sentence": "Dilek dantel örer.", "img": "d-cumle-1/005.jpg", "originalNumber": 5}, {"sentence": "Seda dolma sardı.", "img": "d-cumle-1/006.jpg", "originalNumber": 6}, {"sentence": "Erdal döner ister.", "img": "d-cumle-1/007.jpg", "originalNumber": 7}, {"sentence": "Demir dondurma aldı.", "img": "d-cumle-1/008.jpg", "originalNumber": 8}, {"sentence": "Didem domates ekti.", "img": "d-cumle-1/009.jpg", "originalNumber": 9}, {"sentence": "Doruk düdük öttürdü.", "img": "d-cumle-1/010.jpg", "originalNumber": 10}, {"sentence": "Damla dört adım attı.", "img": "d-cumle-1/011.jpg", "originalNumber": 11}, {"sentence": "Dersi dikkatle dinle.", "img": "d-cumle-1/012.jpg", "originalNumber": 12}, {"sentence": "Ördek dereye dalar.", "img": "d-cumle-1/013.jpg", "originalNumber": 13}, {"sentence": "Adnan dümeni tutar.", "img": "d-cumle-1/014.jpg", "originalNumber": 14}, {"sentence": "Derenin suyu dondu.", "img": "d-cumle-1/015.jpg", "originalNumber": 15}, {"sentence": "Sarı sandık dolu mu?", "img": "d-cumle-1/016.jpg", "originalNumber": 16}, {"sentence": "Eda mandalina soydu.", "img": "d-cumle-1/017.jpg", "originalNumber": 17}, {"sentence": "Kadir demir direk dikti.", "img": "d-cumle-1/018.jpg", "originalNumber": 18}, {"sentence": "Kader deri kemer taktı.", "img": "d-cumle-1/019.jpg", "originalNumber": 19}, {"sentence": "Sude keki dilimledi.", "img": "d-cumle-1/020.jpg", "originalNumber": 20}, {"sentence": "Arda tekeri döndürdü.", "img": "d-cumle-1/021.jpg", "originalNumber": 21}, {"sentence": "Kedi minderinde uyudu.", "img": "d-cumle-1/022.jpg", "originalNumber": 22}, {"sentence": "Derya demlikte nane demler.", "img": "d-cumle-1/023.jpg", "originalNumber": 23}, {"sentence": "Ada odasını süsledi.", "img": "d-cumle-1/024.jpg", "originalNumber": 24}, {"sentence": "Aydın sandalyede dinlenir.", "img": "d-cumle-1/025.jpg", "originalNumber": 25}, {"sentence": "Desenli mendil masada mı?", "img": "d-cumle-2/026.jpg", "originalNumber": 26}, {"sentence": "Maymun daldan dala atladı.", "img": "d-cumle-2/027.jpg", "originalNumber": 27}, {"sentence": "Duru durakta oturuyor mu?", "img": "d-cumle-2/028.jpg", "originalNumber": 28}, {"sentence": "Dolu taneleri damı örttü.", "img": "d-cumle-2/029.jpg", "originalNumber": 29}, {"sentence": "Erdem narı ikiye ayırdı.", "img": "d-cumle-2/030.jpg", "originalNumber": 30}, {"sentence": "Yolda duran adam el salladı.", "img": "d-cumle-2/031.jpg", "originalNumber": 31}, {"sentence": "Diyar odasında radyo dinler.", "img": "d-cumle-2/032.jpg", "originalNumber": 32}, {"sentence": "Dikenli kaktüs saksıda durur.", "img": "d-cumle-2/033.jpg", "originalNumber": 33}, {"sentence": "Deren daireyi makasla kesti.", "img": "d-cumle-2/034.jpg", "originalNumber": 34}, {"sentence": "Nadir dik yoldan dikkatle indi.", "img": "d-cumle-2/035.jpg", "originalNumber": 35}, {"sentence": "Duran eski sandalı onardı.", "img": "d-cumle-2/036.jpg", "originalNumber": 36}, {"sentence": "Selim daldaki armudu alıyor.", "img": "d-cumle-2/037.jpg", "originalNumber": 37}, {"sentence": "Derman testiyi musluktan doldurdu.", "img": "d-cumle-2/038.jpg", "originalNumber": 38}, {"sentence": "Adil ninesinin elinden tuttu.", "img": "d-cumle-2/039.jpg", "originalNumber": 39}, {"sentence": "İdil renkli laleleri demetliyor.", "img": "d-cumle-2/040.jpg", "originalNumber": 40}, {"sentence": "Dila ıslak örtüyü mandalla astı.", "img": "d-cumle-2/041.jpg", "originalNumber": 41}, {"sentence": "Adem altın madalyasını kaldırdı.", "img": "d-cumle-2/042.jpg", "originalNumber": 42}, {"sentence": "Edanur dedesiyle dama oynuyor.", "img": "d-cumle-2/043.jpg", "originalNumber": 43}, {"sentence": "Nida masadaki dört lirayı saydı.", "img": "d-cumle-2/044.jpg", "originalNumber": 44}, {"sentence": "Selen desenli kilimi odaya serdi.", "img": "d-cumle-2/045.jpg", "originalNumber": 45}, {"sentence": "Yanan odunların dumanı yükseliyor.", "img": "d-cumle-2/046.jpg", "originalNumber": 46}, {"sentence": "Sadık yeni sandaletlerini deniyor.", "img": "d-cumle-2/047.jpg", "originalNumber": 47}, {"sentence": "Doktor odada Sadi’yi muayene etti.", "img": "d-cumle-2/048.jpg", "originalNumber": 48}, {"sentence": "Dilara mısırları derin tasa döküyor.", "img": "d-cumle-2/049.jpg", "originalNumber": 49}, {"sentence": "Dayım kuru odunları yan yana sıraladı.", "img": "d-cumle-2/050.jpg", "originalNumber": 50}];
-let i=0;
+let i=okuSaved&&Number.isInteger(okuSaved.at)&&okuSaved.at>=0&&okuSaved.at<entries.length?okuSaved.at:0;
 const $=s=>document.querySelector(s);
 const img=$('#scene'), sentence=$('#sentence'), counter=$('#counterText'), sel=$('#slideSelect');
 sel.innerHTML=entries.map((_,j)=>`<option value="${j+1}">${j+1} / ${entries.length}</option>`).join('');
@@ -320,7 +330,7 @@ function fitScene(){
   img.style.setProperty('--scene-width',w+'px');
   img.style.setProperty('--scene-height',(w/1.5)+'px');
 }
-function show(){
+function show(){okuSave(i,entries.length);
   const e=entries[i];
   const statusBox=document.getElementById('loadStatus');
   statusBox.hidden=false;
@@ -330,7 +340,7 @@ function show(){
     statusBox.hidden=true;img.style.opacity='';
     if(entries[i+1]){const next=new Image(); next.src=entries[i+1].img;}
   };
-  img.onerror=()=>{statusBox.textContent='Görsel yüklenemedi';};
+  img.onerror=()=>{statusBox.textContent='Görsel açılamadı. İnternete bağlanıp tekrar deneyin.';};
   img.src=e.img;
   img.alt=e.sentence;
   sentence.textContent=e.sentence;

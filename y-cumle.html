@@ -156,7 +156,17 @@ opacity:.95}
 #playBtn svg{width:52%;height:52%;display:block;grid-area:1/1;pointer-events:none;}
 #playBtn[aria-pressed="false"] .pause-icon,#playBtn[aria-pressed="true"] .play-icon{display:none;}
 </style>
-<style>.hint .okumino-back{color:#30256b;font-weight:700;text-decoration:underline;white-space:nowrap}.hint .okumino-back:focus-visible{outline:2px solid #30256b}.hint{position:relative;z-index:3}html,body{height:100%;height:100dvh}body{height:100dvh}.app{height:100dvh}@media(max-width:820px) and (orientation:landscape){.app{height:98dvh;margin:1dvh auto}}@media(max-height:600px){.hint{font-size:10px!important}}</style><style>.mediaZone{position:relative}.is-hidden #loadStatus{display:none}.app{height:100dvh}.header a.badge{text-decoration:none;pointer-events:auto;z-index:5}.header a.badge .small{font:700 clamp(9px,1.3vw,15px) system-ui;white-space:nowrap}</style><style>.header a.badge{display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:0!important;gap:0!important}.header a.badge .small{display:block!important;font:700 10px/1.1 system-ui!important;color:#532812!important;margin:0!important}.header a.badge .big{font-size:clamp(19px,min(6vw,5vh),50px)!important;line-height:1!important}@media(max-height:500px){.header a.badge .big{font-size:16px!important}}@media(min-width:900px){.header a.badge .small{font-size:13px!important}}</style></head>
+<style>.hint .okumino-back{color:#30256b;font-weight:700;text-decoration:underline;white-space:nowrap}.hint .okumino-back:focus-visible{outline:2px solid #30256b}.hint{position:relative;z-index:3}html,body{height:100%;height:100dvh}body{height:100dvh}.app{height:100dvh}@media(max-width:820px) and (orientation:landscape){.app{height:98dvh;margin:1dvh auto}}@media(max-height:600px){.hint{font-size:10px!important}}</style><style>.mediaZone{position:relative}.is-hidden #loadStatus{display:none}.app{height:100dvh}.header a.badge{text-decoration:none;pointer-events:auto;z-index:5}.header a.badge .small{font:700 clamp(9px,1.3vw,15px) system-ui;white-space:nowrap}</style><style>.header a.badge{display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:0!important;gap:0!important}.header a.badge .small{display:block!important;font:700 10px/1.1 system-ui!important;color:#532812!important;margin:0!important}.header a.badge .big{font-size:clamp(19px,min(6vw,5vh),50px)!important;line-height:1!important}@media(max-height:500px){.header a.badge .big{font-size:16px!important}}@media(min-width:900px){.header a.badge .small{font-size:13px!important}}</style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OKUMİNO"><meta name="mobile-web-app-capable" content="yes">
+<script>
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+</script><script>
+  const okuPage='y-cumle.html';
+  let okuSaved=null;
+  try{okuSaved=JSON.parse(localStorage.getItem('oku.'+okuPage))}catch{}
+  function okuSave(at,total,extra={}){
+   try{localStorage.setItem('oku.'+okuPage,JSON.stringify({at,total,...extra}));localStorage.setItem('oku.last',okuPage)}catch{}
+  }
+  </script></head>
 <body>
 <div class="app">
   <div class="header">
@@ -187,7 +197,7 @@ opacity:.95}
 </div>
 <script>
 const entries=[{"sentence": "Ayla öykü okur.", "img": "y-cumle-1/001.webp", "originalNumber": 1}, {"sentence": "Oylum unu eliyor.", "img": "y-cumle-1/002.webp", "originalNumber": 2}, {"sentence": "Tülay kayısı yer.", "img": "y-cumle-1/003.webp", "originalNumber": 3}, {"sentence": "Yasin yumurtayı soysun.", "img": "y-cumle-1/004.webp", "originalNumber": 4}, {"sentence": "Ayten aynayı siler.", "img": "y-cumle-1/005.webp", "originalNumber": 5}, {"sentence": "Yaren kaykayla kayıyor.", "img": "y-cumle-1/006.webp", "originalNumber": 6}, {"sentence": "Aysel süt kaynatır.", "img": "y-cumle-1/007.webp", "originalNumber": 7}, {"sentence": "Yunus takla attı.", "img": "y-cumle-1/008.webp", "originalNumber": 8}, {"sentence": "Oya yelek örüyor.", "img": "y-cumle-1/009.webp", "originalNumber": 9}, {"sentence": "Yaman yatakta yatsın.", "img": "y-cumle-1/010.webp", "originalNumber": 10}, {"sentence": "Aysun mumları yakar.", "img": "y-cumle-1/011.webp", "originalNumber": 11}, {"sentence": "Reyyan resmini asar.", "img": "y-cumle-1/012.webp", "originalNumber": 12}, {"sentence": "Yasemin mor kolye takar.", "img": "y-cumle-1/013.webp", "originalNumber": 13}, {"sentence": "Okan koyunları sayar.", "img": "y-cumle-1/014.webp", "originalNumber": 14}, {"sentence": "Oktay kayıkla ilerliyor.", "img": "y-cumle-1/015.webp", "originalNumber": 15}, {"sentence": "Yelkenli limana yönelir.", "img": "y-cumle-1/016.webp", "originalNumber": 16}, {"sentence": "Ayı kayısıları ayıklar.", "img": "y-cumle-1/017.webp", "originalNumber": 17}, {"sentence": "Emel saksıya nane eker.", "img": "y-cumle-1/018.webp", "originalNumber": 18}, {"sentence": "Mine makarnaya sos ekler.", "img": "y-cumle-1/019.webp", "originalNumber": 19}, {"sentence": "Suna yünlü etek ütüler.", "img": "y-cumle-1/020.webp", "originalNumber": 20}, {"sentence": "Eylem ellerini yıkıyor.", "img": "y-cumle-1/021.webp", "originalNumber": 21}, {"sentence": "Koyunlar yaylaya yayılır.", "img": "y-cumle-1/022.webp", "originalNumber": 22}, {"sentence": "Kaya koyu ayran ister.", "img": "y-cumle-1/023.webp", "originalNumber": 23}, {"sentence": "Tay annesiyle yan yana yürür.", "img": "y-cumle-1/024.webp", "originalNumber": 24}, {"sentence": "Maymun iki yana atlar.", "img": "y-cumle-1/025.webp", "originalNumber": 25}, {"sentence": "Yılan kayanın yanına iner.", "img": "y-cumle-2/026.webp", "originalNumber": 26}, {"sentence": "Nuray yastıkları yan yana koyar.", "img": "y-cumle-2/027.webp", "originalNumber": 27}, {"sentence": "Nilay yünleri tek tek sarar.", "img": "y-cumle-2/028.webp", "originalNumber": 28}, {"sentence": "Koray yaya yolunu kullanır.", "img": "y-cumle-2/029.webp", "originalNumber": 29}, {"sentence": "Meryem masalı anlatır.", "img": "y-cumle-2/030.jpg"}, {"sentence": "Ayla ile Oya yan yana öykü okur.", "img": "y-cumle-2/031.jpg"}, {"sentence": "Yasin yumurtayı soyar, Ayla yer.", "img": "y-cumle-2/032.jpg"}, {"sentence": "Yasemin annesiyle yünlü yelek örer.", "img": "y-cumle-2/033.jpg"}, {"sentence": "Yaren kaykayını yolun yanına koyar.", "img": "y-cumle-2/034.jpg"}, {"sentence": "Okan koyunları yaylaya iter.", "img": "y-cumle-2/035.jpg"}, {"sentence": "Nuray yastıkları yan yana sıralar.", "img": "y-cumle-2/036.jpg"}, {"sentence": "Yılan kayaların arasına saklanır.", "img": "y-cumle-2/037.jpg"}, {"sentence": "Ayı iri kütükleri tek tek iter.", "img": "y-cumle-2/038.jpg"}, {"sentence": "Kıymet konuklarına koyu ayran sunar.", "img": "y-cumle-2/039.jpg", "originalNumber": 39}, {"sentence": "Yalın kırık kuklasını onarır.", "img": "y-cumle-2/040.jpg", "originalNumber": 40}, {"sentence": "Oya ile Aylin kol kola yürür.", "img": "y-cumle-2/041.jpg", "originalNumber": 41}, {"sentence": "Rüya kalemlerini kutuya koyuyor.", "img": "y-cumle-2/042.jpg", "originalNumber": 42}, {"sentence": "Nalan yastıkları sırayla koyar.", "img": "y-cumle-2/043.jpg", "originalNumber": 43}, {"sentence": "Tay annesinin yanına yine yürür.", "img": "y-cumle-2/044.jpg", "originalNumber": 44}, {"sentence": "Sümeyye nar tanelerini ayıklar.", "img": "y-cumle-2/045.jpg", "originalNumber": 45}, {"sentence": "Yaman uyku tulumuyla uyuyor.", "img": "y-cumle-2/046.jpg", "originalNumber": 46}, {"sentence": "Reyyan resmini aynanın yanına asıyor.", "img": "y-cumle-2/047.jpg", "originalNumber": 47}, {"sentence": "Yelkenli limana yönelirken Okan el sallar.", "img": "y-cumle-2/048.jpg", "originalNumber": 48}, {"sentence": "Öykü koyu ayranı konuklarına sunar.", "img": "y-cumle-2/049.jpg", "originalNumber": 49}, {"sentence": "Yılan kayaların arasına saklanırken ayı onu arar.", "img": "y-cumle-2/050.jpg", "originalNumber": 50}];
-let i=0;
+let i=okuSaved&&Number.isInteger(okuSaved.at)&&okuSaved.at>=0&&okuSaved.at<entries.length?okuSaved.at:0;
 const $=s=>document.querySelector(s);
 const img=$('#scene'), sentence=$('#sentence'), counter=$('#counterText'), sel=$('#slideSelect');
 sel.innerHTML=`<option value="1">1 / 50</option>
@@ -255,7 +265,7 @@ function fitReading(){
   sentence.style.fontSize=Math.floor(lo)+'px';
 }
 
-function show(){
+function show(){okuSave(i,entries.length);
   const e=entries[i];
   const statusBox=document.getElementById('loadStatus');
   statusBox.hidden=false;
@@ -265,7 +275,7 @@ function show(){
     statusBox.hidden=true;img.style.opacity='';
     if(entries[i+1]){const next=new Image(); next.src=entries[i+1].img;}
   };
-  img.onerror=()=>{statusBox.textContent='Görsel yüklenemedi';};
+  img.onerror=()=>{statusBox.textContent='Görsel açılamadı. İnternete bağlanıp tekrar deneyin.';};
   img.src=e.img;
   img.alt=e.sentence;
   sentence.textContent=e.sentence;
