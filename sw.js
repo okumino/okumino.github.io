@@ -1,6 +1,6 @@
 // OKUMINO: keep downloaded illustrations; update only the page cache.
-const core='okumino-shell-5', media='okumino-cards-1';
-const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','c-hece.html','c-kelime.html','c-cumle.html','b-hece.html','b-kelime.html','b-cumle.html','g-hece.html','g-kelime.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
+const core='okumino-shell-6', media='okumino-cards-1';
+const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','c-hece.html','c-kelime.html','c-cumle.html','b-hece.html','b-kelime.html','b-cumle.html','g-hece.html',''g-kelime.html','g-cumle.html'','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
 const address=name=>new URL(name,self.registration.scope).href;
 async function valid(name,res){
  if(!res||!res.ok)return false;
