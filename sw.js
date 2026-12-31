@@ -1,6 +1,6 @@
 // OKUMINO: keep downloaded illustrations; update only the page cache.
-const core='okumino-shell-14', media='okumino-cards-1';
-const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','c-hece.html','c-kelime.html','c-cumle.html','b-hece.html','b-kelime.html','b-cumle.html','g-hece.html','g-kelime.html','g-cumle.html','c-sesi-hece.html','c-sesi-kelime.html','c-sesi-cumle.html','sh-sesi-hece.html','sh-sesi-kelime.html','sh-sesi-cumle.html','p-sesi-hece.html','p-sesi-kelime.html','p-sesi-cumle.html','h-sesi-hece.html','h-sesi-kelime.html','h-sesi-cumle.html','v-sesi-hece.html','v-sesi-kelime.html','v-sesi-cumle.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
+const core='okumino-shell-15', media='okumino-cards-1';
+const files=['index.html','y-hece.html','y-cumle.html','d-hece.html','d-kelime.html','d-cumle.html','z-hece.html','z-kelime.html','z-cumle.html','c-hece.html','c-kelime.html','c-cumle.html','b-hece.html','b-kelime.html','b-cumle.html','g-hece.html','g-kelime.html','g-cumle.html','c-sesi-hece.html','c-sesi-kelime.html','c-sesi-cumle.html','sh-sesi-hece.html','sh-sesi-kelime.html','sh-sesi-cumle.html','p-sesi-hece.html','p-sesi-kelime.html','p-sesi-cumle.html','h-sesi-hece.html','h-sesi-kelime.html','h-sesi-cumle.html','v-sesi-hece.html','v-sesi-kelime.html','v-sesi-cumle.html','gh-sesi-hece.html','gh-sesi-kelime.html','gh-sesi-cumle.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
 const address=name=>new URL(name,self.registration.scope).href;
 async function valid(name,res){
  if(!res||!res.ok)return false;
@@ -17,7 +17,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(core);
  // Reject incomplete releases, including successful HTTP responses with empty HTML.
  await Promise.all(files.map(async name=>{
-  const res=await timedFetch(address(name),30000);
+  const res=await timedFetch(address(name),name.startsWith('gh-sesi-')?120000:30000);
   if(!await valid(name,res))throw Error('Eksik dosya: '+name);
   await cache.put(address(name),res);
  }));
